@@ -6,7 +6,7 @@
 -16:00 Added altitude in landing-command.
 However: Copter won't start in guided mode because of "bad EKF"(->velocity_horiz=off and pos_horiz_abs=off) and "GPS Glitches". 
 
-2019.01.01:
+2019.01.02:
 
 11:00
 - Herr Groß meinte, dass das GPS erstmal Daten bekommen muss, um zu wissen wo es ist. Deshalb haben wir es für ca. 1,5h auf das Dach des SFZ gestellt (15-16 aktive Satelliten).
